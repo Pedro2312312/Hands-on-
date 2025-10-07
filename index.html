@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hands-ON</title>
+</head>
+
+<body>
+    <h1>Cadastro de alunos</h1>
+    <form id="cadastro-alunos">
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" required>
+        <label for="turma">Turma:</label>
+        <input type="text" id="turma" required>
+        <label for="matricula">Matrícula:</label>
+        <input type="number" id="matricula" required>
+        <button type="submit">Cadastrar</button>
+    </form>
+
+    <h2>Filtros de busca</h2>
+    <div class="filtros">
+        <label for="buscar-nome">Buscar por nome:</label>
+        <input type="text" id="buscar-nome">
+        <button id="btn-buscar-nome">Buscar</button>
+
+        <label for="buscar-turma">Buscar por turma:</label>
+        <input type="text" id="buscar-turma">
+    <button id="btn-buscar-turma">Filtrar</button>
+    </div>
+
+    <h2>Lista de alunos</h2>
+    <button id="exibir-alunos">Exibir todos</button>
+    <p id="carregando"></p>
+
+    <table id="tabela-alunos">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Nome</th>
+                <th>Turma</th>
+                <th>Matrícula</th>
+                <th>Ações</th>
+            </tr>
+        </thead>
+        <tbody id="corpo-tabela"></tbody>
+    </table>
+
+    <script src="script.js"></script>
+</body>
+</html>
